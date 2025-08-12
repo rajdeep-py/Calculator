@@ -1,0 +1,6 @@
+package_rename_config:
+  android:
+    app_name: Naiyo24 Calculator
+    package_name: com.naiyo24.calculator
+    override_old_package: com.old.package.name
+    lang: kotlin

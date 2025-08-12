@@ -6,7 +6,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.calculator"
+    namespace = "com.naiyo24.calculator"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -18,10 +18,15 @@ android {
     kotlinOptions {
         jvmTarget = JavaVersion.VERSION_11.toString()
     }
+    dependencies {
+    // ...
+    implementation("com.google.android.material:material:1.14.0-alpha03")
+    // ...
+}
 
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
-        applicationId = "com.example.calculator"
+        applicationId = "com.naiyo24.calculator"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion
